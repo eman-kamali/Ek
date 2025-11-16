@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html dir="rtl">
+    <head>
+        <title>التسجيل في منحة دراسية</title>
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background: linear-gradient(to bottom, #e6eef6 , #ffffff);
+                direction: rtl;
+                margin: 0;
+                padding: 0;
+            }
+            .form-container{
+                background: #ffffff;
+                width: 60%;
+                margin: 45px auto;
+                padding: 30px;
+                border: 1px solid #cdd7e0;
+                border-radius: 12px;
+            }
+            table{
+                width: 100%;
+                height: 100%;
+                border-collapse: collapse;
+            }
+            .col1{
+                width: 25%;
+                font-weight: bold;
+                color: #0d2c52;
+            }
+            .col2{
+                width: 75%;
+            }
+            h2{
+                text-align: center;
+                font-size: 26px;
+                margin-bottom: 25px;
+                font-weight: bold;
+                letter-spacing: 1px;
+                color: #051426;
+                box-shadow: 0 5px 20px rgba(0, 50, 100, 0.15);
+            }
+            .btns{
+                display: flex;
+                justify-content: space-between;
+            }
+            .submit-btn{
+                background: #2988ee;
+            }
+            .delete-btn{
+                background: rgb(239, 11, 56);
+
+            }
+            .submit-btn , .delete-btn{
+                width: 45%;
+                padding: 15px;
+                color: white;
+                border: none;
+                border-radius: 8px;
+                font-size: 18px;
+                cursor: pointer;
+                margin-top: 15px;
+                transition: 0.3s;
+                letter-spacing: 1px;
+            }
+            textarea{
+                height: 90px;
+                resize: none;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="form-container">
+            <h2>نموذج التسجيل في منحة دراسية</h2>
+            <form>
+                <table border="0">
+                    <tr>
+                        <td class="col1">الاسم الكامل: </td><td class="col2"><input type="text" name="fullname" required></td>
+                    </tr>
+                    <tr>
+                        <td class="col1">البريد الالكتروني: </td><td class="col2"><input type="email" name="email" required></td>
+                    </tr>
+                    <tr>
+                        <td class="col1">رقم الهاتف: </td><td class="col2"><input type="text" name="phone" required></td>
+                    </tr>
+                    <tr>
+                        <td class="col1">تاريخ الميلاد: </td><td class="col2"><input type="date" name="birthdate" required></td>
+                    </tr>
+                    <tr>
+                        <td class="col1">الجنس: </td><td class="col2"><select name="gender" required>
+                            <option value=""> اختر...</option>
+                            <option value="ذكر">ذكر</option>
+                            <option value="انثى">انثى</option>
+                        </select></td>
+                    </tr>
+                    <tr>
+                        <td class="col1">البلد: </td><td class="col2"><input type="text" name="country" placeholder="مثال: اليمن" required></td>
+                    </tr>
+                    <tr>
+                        <td class="col1">المؤهل الدراسي</td><td class="col2"><select name="education" required>
+                            <option value="">اختر...</option>
+                            <option value="ثانوي">ثانوي</option>
+                            <option value="دبلوم">دبلوم</option>
+                            <option value="بكلاريوس">بكلاريوس</option>
+                            <option value="ماجستير">ماجستير</option>
+                        </select></td>
+                    </tr>
+                    <tr>
+                        <td class="col1">التخصص: </td><td class="col2"><input type="text" name="major" required></td>
+                    </tr>
+                    <tr>
+                        <td class="col1">سبب التقديم: </td><td class="col2"><textarea name="reason" required></textarea></td>
+                    </tr>
+                </table>
+                <div class="btns">
+                    <button class="submit-btn" type="submit">ارسال</button>
+                    <button class="delete-btn" type="reset">حذف البيانات</button>
+                </div>
+            </form>
+        </div>
+        <p><strong><u>م. <mark>ايمان الكمالي</mark></u></strong></p>
+    </body>
+</html>
