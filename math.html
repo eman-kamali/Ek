@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>عمليات على رقمين</title>
+
+    <style>
+        body {
+            background-color: #f3f6fa;
+            font-family: Arial, sans-serif;
+            direction: rtl;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="number"],
+        input[type="text"] {
+            padding: 8px;
+            width: 180px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+
+        a {
+            padding: 6px 15px;
+            background-color: #e3e9ff;
+            border: 1px solid #6c7bff;
+            border-radius: 6px;
+            text-decoration: none;
+            color: #283593;
+            margin: 0 5px;
+            transition: 0.2s;
+        }
+
+        a:hover {
+            background-color: #d1d8ff;
+            border-color: #3f51b5;
+        }
+
+        #resultBox {
+            background-color: #fff;
+        }
+    </style>
+
+</head>
+
+<body>
+    <label>الرقم الأول (x):</label>
+    <input type="number" id="input1">
+    <br><br>
+
+    <label>الرقم الثاني (y):</label>
+    <input type="number" id="input2">
+    <br><br>
+
+    <a href="#" onclick="calculate('+')">جمع</a> |
+    <a href="#" onclick="calculate('-')">طرح</a> |
+    <a href="#" onclick="calculate('*')">ضرب</a> |
+    <a href="#" onclick="calculate('/')">قسمة</a>
+
+    <br><br>
+
+    <label>الناتج:</label>
+    <input type="text" id="resultBox">
+
+    <script>
+        function calculate(op) {
+            var x = Number(document.getElementById("input1").value);
+            var y = Number(document.getElementById("input2").value);
+            var result;
+
+            if (op === '+') result = x + y;
+            else if (op === '-') result = x - y;
+            else if (op === '*') result = x * y;
+            else if (op === '/') {
+                result = (y === 0) ? "لا يمكن القسمة على صفر" : x / y;
+            }
+
+            document.getElementById("resultBox").value = result;
+        }
+    </script>
+</body>
+</html>
